@@ -30,6 +30,56 @@ The objective is not only to make the programs work, but also to understand **wh
 
 ---
 
+# 📘 The Book: C01
+
+All my notes for this module are collected in one bilingual book (Arabic + English). It explains every new concept of this module from scratch, with working examples, summaries and exercises with answers.
+
+**[Open the book (rendered)](https://htmlpreview.github.io/?https://github.com/RaneemAlhorany/CPP_Module_01/blob/main/C01.html)** · [Source file: `C01.html`](./C01.html)
+
+> Tip: download `C01.html` and open it in any browser to read it offline.
+
+| | |
+|---|---|
+| Chapters | 13 + glossary + quick reference |
+| Code examples | 59, all compiled with `-Wall -Wextra -Werror -std=c++98` |
+| Exercises | 13, with answers |
+| Languages | Arabic, English, or both (toggle at the top) |
+
+**What's inside:**
+
+1. **Objects in depth:** objects and access (`protected`, member vs non-member functions), `this` and `*this`, construction in depth
+2. **Memory:** stack vs heap and automatic storage, `new` / `delete` step by step, arrays of objects
+3. **Pointers and references:** variable vs pointer vs reference with memory diagrams, reference and pointer members
+4. **Strings and files:** `find`, `npos`, `c_str`, `ifstream` / `ofstream`, the `eof()` trap
+5. **Choosing behaviour at run time:** switch fall-through and member function pointers
+6. **Final project:** a log filter that combines every concept
+
+> **Level 2 of the series.** Concepts already covered in level 1 are not repeated; each chapter points back to them.
+> Level 1, **C00**, lives in [CPP_Module_00](https://github.com/RaneemAlhorany/CPP_Module_00) · [open it](https://htmlpreview.github.io/?https://github.com/RaneemAlhorany/CPP_Module_00/blob/main/C00.html)
+
+---
+
+# 🗂 Project Structure
+
+```
+CPP_Module_01/
+│
+├── c01/
+│   ├── ex00/          # BraiiiiiiinnnzzzZ
+│   ├── ex01/          # Moar Brainz!
+│   ├── ex02/          # HI THIS IS BRAIN
+│   ├── ex03/          # Unnecessary Violence
+│   ├── ex04/          # Sed is for Losers
+│   ├── ex05/          # Harl 2.0
+│   └── ex06/          # Harl Filter
+│
+├── c01 summary/       # my concept notes (.cpp files + subject)
+├── C01.html           # the book built from these notes
+└── README.md
+```
+
+---
+
 # 🗂 Exercises
 
 ## ex00 — BraiiiiiiinnnzzzZ
